@@ -1,0 +1,13 @@
+site_name: KedmaneeKey Help
+site_url: https://mangopaul.github.io/kedmaneekey-help
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - search.highlight
+  palette:
+    primary: indigo
+    accent: indigo
+
+nav:
+  - Home: index.md
